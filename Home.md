@@ -1,1 +1,3 @@
-Test von vk 28.09.2021
+### Please support with a donation.
+
+https://linuxecke.volkoh.de/vokoscreen/vokoscreen-donate.html
